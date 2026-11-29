@@ -5,12 +5,16 @@
   "scripts": {
     "dev": "concurrently --names client,server --prefix-colors magenta,cyan --kill-others-on-fail \"npm --prefix client run dev\" \"npm --prefix server run dev\"",
     "install:all": "npm install && npm --prefix client install && npm --prefix server install",
-    "test": "npm --prefix server test",
+    "test": "npm --prefix server test && npm --prefix client test",
     "typecheck": "npm --prefix server run typecheck && cd client && npx tsc -b",
     "build": "npm --prefix client run build",
     "lint": "npm --prefix client run lint"
   },
   "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
     "concurrently": "^10.0.7"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0"
   }
 }
