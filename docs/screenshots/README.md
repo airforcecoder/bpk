@@ -36,4 +36,4 @@ Review each screenshot for loading errors and confirm it depicts the current GUI
 ![Admin login](docs/screenshots/admin-login.png)
 ```
 
-Commit the images and README together on the documentation branch. Replace the draft project wordmark with the client-approved logo if available.
+Commit the images and README together on the documentation branch.
