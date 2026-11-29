@@ -1,6 +1,8 @@
 # Banana Pudding Krazy
 
-![Banana Pudding Krazy project wordmark](docs/bpk-wordmark.svg)
+<p align="center">
+  <img src="docs/bpk-project-mascot.png" alt="Tech Mix 27 Banana Pudding Krazy project mascot" width="360" />
+</p>
 
 **Tech Mix 27 | Sacramento State | CSC 190 / CSC 191 Senior Project**
 
