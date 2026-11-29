@@ -1,11 +1,12 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { Link } from 'react-router'
 import './HomePage.css'
 import PromoBanner from '../components/promoBanner'
 
 /* BPK-100 imports for homepage menu slideshow display  */
 import ProductDetailsModal from '../components/ProductDetailsModal'
-import {getProducts} from '../services/productService'
+import { useProducts } from '../hooks/useProducts'
+import CatalogStatus from '../components/CatalogStatus'
 import type { Product } from '../data/mockProducts'
 
 
@@ -62,29 +63,10 @@ function HomePage() {
 /* removed old slide state for new homepage hero carousel with updated content */
 
   /* BPK-100: Homepage menu slideshow display. Fetch products from productService and display them in a carousel. */
-  const [products, setProducts] = useState<Product[]>([])
+    const { products, status, retry, isDemo } = useProducts()
   const [featuredIndex, setFeaturedIndex] = useState(0)
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null)
-  const [productLoading, setProductLoading] = useState(true)
-  const [productError, setProductError] = useState(false)
-  useEffect(() => {
-    let isCurrent = true
-    getProducts()
-      .then((data) => {
-        if (isCurrent) {setProducts(data)}
-      })
-      .catch(() => {
-        if (isCurrent) {setProductError(true)}
-      })
-      .finally(() => {
-        if (isCurrent) {setProductLoading(false)}
-      })
-
-      return () => {
-        isCurrent = false
-      } 
-  }, [])
-
+  const hasProducts = status === 'ready' && products.length > 0
 
   return (
     <main className="home">
@@ -95,17 +77,16 @@ function HomePage() {
       <section className="page-container home__section">
         <h2 className="home__section-title">Menu</h2>
 
-        {productLoading && <p>Loading products...</p>}
+                <CatalogStatus
+          status={status}
+          isEmpty={products.length === 0}
+          isDemo={isDemo}
+          onRetry={retry}
+          loadingText="Loading products..."
+          emptyText="No products available."
+        />
 
-        {productError && (
-          <p>Error loading products. Please try again later.</p>
-        )}
-
-        {!productLoading && !productError && products.length === 0 && (
-          <p>No products available.</p>
-        )}
-
-        {!productLoading && !productError && products.length > 0 && (
+        {hasProducts && (
         
         <div className="home__hero home__menu-hero">
   <div className="home__slide home__slide--active">
@@ -169,7 +150,7 @@ function HomePage() {
 </div>
         )}
 
-        {!productLoading && !productError && products.length > 0 && (
+                {hasProducts && (
           <p className="home__menu-counter">
             {featuredIndex + 1} of {products.length}
           </p>

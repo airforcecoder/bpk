@@ -1,0 +1,17 @@
+.catalog-status__error {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.catalog-status__error .btn {
+  margin-top: 0.75rem;
+}
+
+.catalog-status__demo {
+  margin: 0 0 1rem;
+  padding: 0.5rem 0.75rem;
+  border: 2px dashed var(--color-purple, #92278f);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  text-align: center;
+}
