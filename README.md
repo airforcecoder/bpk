@@ -1,5 +1,181 @@
-# bpk
-Banana Pudding Krazy Website
+# Banana Pudding Krazy
+
+![Banana Pudding Krazy project wordmark](docs/bpk-wordmark.svg)
+
+**Tech Mix 27 | Sacramento State | CSC 190 / CSC 191 Senior Project**
+
+[View our website demo](https://airforcecoder.github.io/bpk/)
+
+## Project overview
+
+We are developing a full-stack website for Banana Pudding Krazy, a specialty dessert and catering business. The goal is to give customers a place to browse the menu, customize products, and place pickup orders online. The business owner will have an admin dashboard for managing products, availability, pickup schedules, orders and sales.
+
+Our Fall 2026 work focuses on building the customer-facing website and the foundation for the backend. In Spring 2027 we plan to connect the remaining features to persistent storage, payment processing and the admin tools.
+
+## Development team
+
+- Ian Wright — Team lead
+- Raphael Lobatos
+- Karan Dhami
+- Kamran Hessabi
+- Parsa Valizadeh Asl
+- Margarette Ona
+
+## Current features (Fall 2026)
+
+- Homepage, navigation, menu, About and catering pages.
+- Product cards and details with size options, customizations, quantity controls, search, filtering and sold-out states.
+- Shopping cart with add, remove, quantity updates, subtotal calculations and a navbar cart count.
+- Product catalog API integration in local development, with demo data on GitHub Pages.
+- Development administrator authentication, dashboard with sample data, and product create/update API foundation.
+- Announcement editor and public notice prototype.
+- Catering form with validation; submissions are not saved or sent yet.
+
+The public demo is frontend-only. Production payments, order fulfillment, durable storage and production authentication are still in development.
+
+## Sprint 5–9 timeline (Spring 2027)
+
+This is our current planned Jira backlog as of November 29, 2026. Features and sprint assignments may change during planning.
+
+### Sprint 5 (Jan 26 – Feb 8, 2027)
+
+- Database foundation, migrations and local storage ([BPK-159](https://bpk-techmix27.atlassian.net/browse/BPK-159))
+- Pickup availability API, slots and closures ([BPK-158](https://bpk-techmix27.atlassian.net/browse/BPK-158))
+- Checkout intent API for provisional orders ([BPK-157](https://bpk-techmix27.atlassian.net/browse/BPK-157))
+- Admin product add/edit forms ([BPK-150](https://bpk-techmix27.atlassian.net/browse/BPK-150))
+- Protected admin dashboard access and navigation ([BPK-57](https://bpk-techmix27.atlassian.net/browse/BPK-57))
+
+### Sprint 6 (Feb 9 – Feb 22, 2027)
+
+- Persistent order intents and confirmed orders ([BPK-160](https://bpk-techmix27.atlassian.net/browse/BPK-160))
+- Admin pickup schedule editor and blocked dates ([BPK-161](https://bpk-techmix27.atlassian.net/browse/BPK-161))
+- Customer pickup checkout form ([BPK-162](https://bpk-techmix27.atlassian.net/browse/BPK-162))
+- Product stock model and admin quantity API ([BPK-163](https://bpk-techmix27.atlassian.net/browse/BPK-163))
+- Customer contact form and validation ([BPK-164](https://bpk-techmix27.atlassian.net/browse/BPK-164))
+- Catering request submission and durable receipt ([BPK-151](https://bpk-techmix27.atlassian.net/browse/BPK-151))
+
+### Sprint 7 (Feb 23 – Mar 8, 2027)
+
+- Checkout summary, tax and sandbox payments ([BPK-12](https://bpk-techmix27.atlassian.net/browse/BPK-12))
+- Order status rules and fulfillment API ([BPK-67](https://bpk-techmix27.atlassian.net/browse/BPK-67))
+- Admin order inbox, details and filtering ([BPK-77](https://bpk-techmix27.atlassian.net/browse/BPK-77))
+- Persistent product catalog and media references ([BPK-165](https://bpk-techmix27.atlassian.net/browse/BPK-165))
+- Admin catering inbox and request status ([BPK-166](https://bpk-techmix27.atlassian.net/browse/BPK-166))
+- Secure contact submissions and confirmation ([BPK-167](https://bpk-techmix27.atlassian.net/browse/BPK-167))
+
+### Sprint 8 (Mar 9 – Mar 21, 2027)
+
+- Hosted payment integration and verified order confirmation ([BPK-168](https://bpk-techmix27.atlassian.net/browse/BPK-168))
+- Order receipts and shared outbound email service ([BPK-55](https://bpk-techmix27.atlassian.net/browse/BPK-55))
+- Admin business details editor ([BPK-169](https://bpk-techmix27.atlassian.net/browse/BPK-169))
+- Admin fulfillment UI and cancellation ([BPK-170](https://bpk-techmix27.atlassian.net/browse/BPK-170))
+- Server-stored announcements and public notices ([BPK-171](https://bpk-techmix27.atlassian.net/browse/BPK-171))
+- Server-side stock validation when submitting orders ([BPK-172](https://bpk-techmix27.atlassian.net/browse/BPK-172))
+
+### Sprint 9 (Mar 22 – Apr 4, 2027)
+
+- Fulfillment and catering follow-up emails ([BPK-173](https://bpk-techmix27.atlassian.net/browse/BPK-173))
+- Product retirement and ingredient/allergen editing ([BPK-174](https://bpk-techmix27.atlassian.net/browse/BPK-174))
+- Pickup capacity enforcement ([BPK-175](https://bpk-techmix27.atlassian.net/browse/BPK-175))
+- Sales analytics by date, revenue and order status ([BPK-8](https://bpk-techmix27.atlassian.net/browse/BPK-8))
+- Product, flavor and size sales rankings ([BPK-10](https://bpk-techmix27.atlassian.net/browse/BPK-10))
+- End-to-end testing, security and deployment readiness ([BPK-176](https://bpk-techmix27.atlassian.net/browse/BPK-176))
+
+## Website screenshots
+
+Current working GUI: [Home](https://airforcecoder.github.io/bpk/#/), [Menu](https://airforcecoder.github.io/bpk/#/menu), [Cart](https://airforcecoder.github.io/bpk/#/cart), [Catering](https://airforcecoder.github.io/bpk/#/catering), [Admin login](https://airforcecoder.github.io/bpk/#/admin/login).
+
+Actual screenshots still need to be captured and added here before submission. See [screenshot instructions](docs/screenshots/README.md).
+
+## Entity relationship diagram (ERD)
+
+Our proposed relational database design is based on the Fall 2026 project presentation. It shows the planned product catalog, availability, customer orders, pickup slots, admin users, notices and catering requests. The diagram is conceptual; the current application does not yet have a deployed PostgreSQL database.
+
+```mermaid
+erDiagram
+    PRODUCTS ||--o{ PRODUCT_SIZES : has
+    PRODUCTS ||--o{ AVAILABILITY : tracks
+    PRODUCTS ||--o{ ORDER_ITEMS : referenced_by
+    PICKUP_SLOTS ||--o{ ORDERS : scheduled_for
+    ORDERS ||--|{ ORDER_ITEMS : contains
+    ORDERS ||--o{ NOTICES : generates
+
+    PRODUCTS {
+        string id PK
+        string name
+        string description
+        string image_ref
+        string status
+    }
+    PRODUCT_SIZES {
+        string id PK
+        string product_id FK
+        string size
+        decimal price
+    }
+    AVAILABILITY {
+        string id PK
+        string product_id FK
+        date day
+        int quantity
+    }
+    PICKUP_SLOTS {
+        string id PK
+        date day
+        string time_window
+        int max_orders
+    }
+    ORDERS {
+        string id PK
+        string pickup_slot_id FK
+        string customer_name
+        string customer_email
+        string customer_phone
+        string status
+        decimal total
+    }
+    ORDER_ITEMS {
+        string id PK
+        string order_id FK
+        string product_id FK
+        string selected_size
+        int quantity
+        decimal unit_price
+    }
+    ADMIN_USERS {
+        string id PK
+        string email
+        string role
+        string password_hash
+    }
+    NOTICES {
+        string id PK
+        string order_id FK
+        string type
+        datetime sent_at
+    }
+    CATERING_REQUESTS {
+        string id PK
+        string customer_name
+        string customer_email
+        date event_date
+        int headcount
+        string status
+    }
+```
+
+Product retirement should preserve historical order records. Customer information will need appropriate access controls and retention rules. Payment card information is intended to stay with the hosted payment provider, not our database.
+
+## Technologies
+
+| Currently used | Planned |
+|---|---|
+| React, TypeScript, Vite, HTML/CSS | PostgreSQL |
+| Node.js, Express | Hosted backend, hosted payment processing and email notifications |
+| Vitest, Supertest, GitHub Actions | End-to-end production testing |
+| GitHub Pages (frontend demo) | Production deployment |
+
+## Developer documentation
 
 ## Project layout
 
@@ -32,7 +208,7 @@ Other root scripts:
 
 | Command | What it does |
 |---|---|
-| `npm test` | Runs the API tests (Vitest + Supertest) |
+| `npm test` | Runs server and frontend tests (Vitest + Supertest) |
 | `npm run typecheck` | Type checks the server and the client |
 | `npm run build` | Builds the frontend into `client/dist` |
 | `npm run lint` | Lints the frontend |
@@ -276,21 +452,16 @@ The import path assumes the file is in `client/src/components/`. For one product
 | [`server/test/products.test.ts`](server/test/products.test.ts) | GET endpoint tests, including the error cases |
 | [`server/test/products.write.test.ts`](server/test/products.write.test.ts) | POST/PUT tests. Each test gets a fresh app and store, so they don't depend on order |
 
-### Where components could switch to the API later
+### Current frontend integration
 
-BPK-140 adds the API without changing any existing components. These still use the mock data directly and are the places to switch over:
-
-- **Menu page:** `client/src/pages/MenuPage.tsx` loads products through `getProducts()` in [`client/src/services/productService.ts`](client/src/services/productService.ts). Changing that one function to `fetch('/api/products')` switches the menu over with no component changes. A `getProductById()` for `/api/products/:id` belongs there too.
-- **Product card and details modal:** `ProductCard.tsx` and `ProductDetailsModal.tsx` import the `Product` type from `client/src/data/mockProducts.ts`. They could import it from `shared/product.ts` directly, and then the re-export file can be deleted.
-- **Home page:** `client/src/pages/HomePage.tsx` has its own hardcoded sizes, prices and flavors. They don't update when `shared/product.ts` changes.
-- **Cart, order and search:** not built yet (cart and order are placeholders). Build them on the API from the start.
-- **Admin dashboard:** `client/src/data/dashboardSummary.ts` has its own sample products.
+- The menu uses `getProducts()` in `client/src/services/productService.ts`. Local development requests the product API; GitHub Pages and explicit demo mode use the shared mock products.
+- The cart uses shared React context and pricing utilities; order submission and payment remain planned work.
+- The admin dashboard uses sample summary data and is not connected to live business records.
 
 ### Known gaps
 
 - **No persistence or auth for writes.** POST/PUT changes live in memory and are lost when the server restarts.
 - **Authentication is development-focused.** The current administrator authentication implementation uses a development-only demo account and in-memory session storage. A database-backed identity system is future work.
-- **The live site has no API.** The GitHub Pages deploy only hosts the built frontend, so `/api` doesn't exist there and the Vite proxy is development only. Before production code calls the API, the backend needs a host and the frontend needs that URL (for example an env variable), or a fallback to the mock data.
-- **Missing product images.** Only `og-nilla.jpg` and `margherita-pizza.jpg` exist in `client/public/images/`. The images for prod-003 to prod-006 don't, so those cards show "No image".
-- **Large image.** `margherita-pizza.jpg` is about 10.6 MB and should be resized for use on product cards.
-- **Placeholder products.** prod-002 to prod-006 (pizza, salad, fries, milkshake, sandwich) are sample data. OG Nilla is the only real BPK product so far.
+- **The live site has no API.** GitHub Pages hosts the frontend only; the product service uses demo data there. A hosted backend is still needed.
+- **Product content needs final client approval.** The catalog contains pudding products and associated images, some of which are provisional. Prices, photo matches, ingredients and allergens must be verified before production.
+- **Checkout and fulfillment are not live.** The cart is functional, but order submission, payment, email notifications and database persistence are future work.
