@@ -87,7 +87,25 @@ This is our current planned Jira backlog as of November 29, 2026. Features and s
 
 Current working GUI: [Home](https://airforcecoder.github.io/bpk/#/), [Menu](https://airforcecoder.github.io/bpk/#/menu), [Cart](https://airforcecoder.github.io/bpk/#/cart), [Catering](https://airforcecoder.github.io/bpk/#/catering), [Admin login](https://airforcecoder.github.io/bpk/#/admin/login).
 
-Actual screenshots still need to be captured and added here before submission. See [screenshot instructions](docs/screenshots/README.md).
+The following screenshots were captured from our working frontend demo on November 30, 2026. The public demo uses sample data; orders and catering requests are not submitted or saved, payments are not enabled, and the admin authentication API runs locally.
+
+| Home | Menu and filters |
+| --- | --- |
+| <img src="docs/screenshots/home.png" alt="BPK homepage with announcements and featured products" width="360" /> | <img src="docs/screenshots/menu.png" alt="Product catalog with search, sorting, availability and sold-out products" width="360" /> |
+
+| Product details | Shopping cart |
+| --- | --- |
+| <img src="docs/screenshots/product-details.png" alt="Product modal with size, customization and quantity options" width="360" /> | <img src="docs/screenshots/cart.png" alt="Cart with multiple products, quantities and calculated total" width="360" /> |
+
+| Catering request | Request review |
+| --- | --- |
+| <img src="docs/screenshots/catering.png" alt="Catering request form using example information" width="360" /> | <img src="docs/screenshots/catering-review.png" alt="Catering request preview, not submitted or saved" width="360" /> |
+
+| About | Admin sign-in |
+| --- | --- |
+| <img src="docs/screenshots/about.png" alt="Business About page and contact information" width="360" /> | <img src="docs/screenshots/admin-login.png" alt="Restricted administrator sign-in interface" width="360" /> |
+
+The screenshots show the actual implemented GUI rather than the original Figma prototype. See [screenshot instructions](docs/screenshots/README.md) for updating these images in future sprints.
 
 ## Entity relationship diagram (ERD)
 
