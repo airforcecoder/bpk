@@ -37,9 +37,9 @@ The public demo is frontend-only. Production payments, order fulfillment, durabl
 
 ## Sprint 5–9 timeline (Spring 2027)
 
-This is our current planned Jira backlog as of November 29, 2026. Features and sprint assignments may change during planning.
+This is our planned CSC 191 timeline based on the Jira backlog, verified November 30, 2026. Each of the 29 stories is estimated at 4 story points (approximately 4 hours under our team's estimation convention). Total planned effort: 116 story points. Features and sprint assignments may change during planning.
 
-### Sprint 5 (Jan 26 – Feb 8, 2027)
+### Sprint 5 (Jan 26 – Feb 8, 2027) — 20 story points
 
 - Database foundation, migrations and local storage ([BPK-159](https://bpk-techmix27.atlassian.net/browse/BPK-159))
 - Pickup availability API, slots and closures ([BPK-158](https://bpk-techmix27.atlassian.net/browse/BPK-158))
@@ -47,7 +47,7 @@ This is our current planned Jira backlog as of November 29, 2026. Features and s
 - Admin product add/edit forms ([BPK-150](https://bpk-techmix27.atlassian.net/browse/BPK-150))
 - Protected admin dashboard access and navigation ([BPK-57](https://bpk-techmix27.atlassian.net/browse/BPK-57))
 
-### Sprint 6 (Feb 9 – Feb 22, 2027)
+### Sprint 6 (Feb 9 – Feb 22, 2027) — 24 story points
 
 - Persistent order intents and confirmed orders ([BPK-160](https://bpk-techmix27.atlassian.net/browse/BPK-160))
 - Admin pickup schedule editor and blocked dates ([BPK-161](https://bpk-techmix27.atlassian.net/browse/BPK-161))
@@ -56,7 +56,7 @@ This is our current planned Jira backlog as of November 29, 2026. Features and s
 - Customer contact form and validation ([BPK-164](https://bpk-techmix27.atlassian.net/browse/BPK-164))
 - Catering request submission and durable receipt ([BPK-151](https://bpk-techmix27.atlassian.net/browse/BPK-151))
 
-### Sprint 7 (Feb 23 – Mar 8, 2027)
+### Sprint 7 (Feb 23 – Mar 8, 2027) — 24 story points
 
 - Checkout summary, tax and sandbox payments ([BPK-12](https://bpk-techmix27.atlassian.net/browse/BPK-12))
 - Order status rules and fulfillment API ([BPK-67](https://bpk-techmix27.atlassian.net/browse/BPK-67))
@@ -65,7 +65,7 @@ This is our current planned Jira backlog as of November 29, 2026. Features and s
 - Admin catering inbox and request status ([BPK-166](https://bpk-techmix27.atlassian.net/browse/BPK-166))
 - Secure contact submissions and confirmation ([BPK-167](https://bpk-techmix27.atlassian.net/browse/BPK-167))
 
-### Sprint 8 (Mar 9 – Mar 21, 2027)
+### Sprint 8 (Mar 9 – Mar 21, 2027) — 24 story points
 
 - Hosted payment integration and verified order confirmation ([BPK-168](https://bpk-techmix27.atlassian.net/browse/BPK-168))
 - Order receipts and shared outbound email service ([BPK-55](https://bpk-techmix27.atlassian.net/browse/BPK-55))
@@ -74,7 +74,7 @@ This is our current planned Jira backlog as of November 29, 2026. Features and s
 - Server-stored announcements and public notices ([BPK-171](https://bpk-techmix27.atlassian.net/browse/BPK-171))
 - Server-side stock validation when submitting orders ([BPK-172](https://bpk-techmix27.atlassian.net/browse/BPK-172))
 
-### Sprint 9 (Mar 22 – Apr 4, 2027)
+### Sprint 9 (Mar 22 – Apr 4, 2027) — 24 story points
 
 - Fulfillment and catering follow-up emails ([BPK-173](https://bpk-techmix27.atlassian.net/browse/BPK-173))
 - Product retirement and ingredient/allergen editing ([BPK-174](https://bpk-techmix27.atlassian.net/browse/BPK-174))
@@ -195,7 +195,30 @@ Product retirement should preserve historical order records. Customer informatio
 | Vitest, Supertest, GitHub Actions | End-to-end production testing |
 | GitHub Pages (frontend demo) | Production deployment |
 
-## Running locally
+## Testing
+
+Formal system, end-to-end, security and client acceptance testing will be completed in CSC 191. During CSC 190, the team already implemented automated frontend and backend tests; the November 29 project check recorded 142 passing tests (120 server and 22 frontend).
+
+Run the current checks from the repository root:
+
+```bash
+npm test
+npm run typecheck
+npm run lint
+npm run build
+```
+
+## Deployment
+
+The [current GitHub Pages demo](https://airforcecoder.github.io/bpk/) hosts the frontend with sample data. The Express API runs locally; live orders, payments and persistent storage are not deployed.
+
+Production hosting, database configuration, secure payment integration and final deployment instructions are planned for CSC 191.
+
+## Developer instructions
+
+The following instructions support local development. Full production developer and maintenance instructions will be completed in CSC 191.
+
+### Running locally
 
 Requires Node.js 22 or newer.
 
@@ -206,8 +229,6 @@ npm run dev
 
 - Frontend: http://localhost:5173/bpk/
 - API: http://localhost:3001/api/products
-
-Run `npm test`, `npm run typecheck`, `npm run lint` and `npm run build` to check the project.
 
 For local admin testing, copy [`server/.env.example`](server/.env.example) to `server/.env` and set your own development credentials. Never commit the `.env` file.
 
