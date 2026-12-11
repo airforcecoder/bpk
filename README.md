@@ -111,6 +111,11 @@ The screenshots show the actual implemented GUI rather than the original Figma p
 
 Our proposed relational database design is based on the Fall 2026 project presentation. It shows the planned product catalog, availability, customer orders, pickup slots, admin users, notices and catering requests. The diagram is conceptual; the current application does not yet have a deployed PostgreSQL database.
 
+![Banana Pudding Krazy conceptual entity relationship diagram](docs/erd-diagram.svg)
+
+<details>
+<summary>View editable Mermaid source</summary>
+
 ```mermaid
 erDiagram
     PRODUCTS ||--o{ PRODUCT_SIZES : has
@@ -183,6 +188,8 @@ erDiagram
         string status
     }
 ```
+
+</details>
 
 Product retirement should preserve historical order records. Customer information will need appropriate access controls and retention rules. Payment card information is intended to stay with the hosted payment provider, not our database.
 
