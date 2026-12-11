@@ -16,11 +16,11 @@ Our Fall 2026 work focuses on building the customer-facing website and the found
 
 ## Development team
 
-- Ian Wright — Team lead
+- Ian Wright
 - Raphael Lobatos
 - Karan Dhami
 - Kamran Hessabi
-- Parsa Valizadeh Asl
+- Parsa Valizadeh Asl — Team lead
 - Margarette Ona
 
 ## Current features (Fall 2026)
